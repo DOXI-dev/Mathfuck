@@ -19,7 +19,7 @@ Just go to: https://doxi-dev.github.io/Mathfuck
 
 Or download the python script:
 ```bash
-git clone https://github.com/DOXI-dev/mathfuck.git
+git clone https://github.com/DOXI-dev/Mathfuck.git
 cd mathfuck
 python3 mathfuck.py
 ```
