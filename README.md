@@ -2,7 +2,6 @@
 > **The world's smallest functionally complete scientific calculator.**\
 > **1** operator. **1** constant. Only **3** buttons. No mercy.
 
----
 ## How does it work?
 
 Mathematicians proved that a calculator with a single operator **EML** combined with the constant **1** is functionally complete.
@@ -14,7 +13,6 @@ $$\text{EML}(a, b) = e^a - \ln(b)$$
 - You only get three keys: **`EML`**, **`1`**, and **`ENTER`**.
 - It uses an RPN stack.
 - If you mess up your stack, restart the calculator and rethink your life choices.
----
 
 ## Quick Start
 Just go to: https://doxi-dev.github.io/mathfuck
@@ -26,7 +24,6 @@ cd mathfuck
 python3 mathfuck.py
 ```
 
----
 ## License and notes
 
 MIT License — Do whatever you want with it, if you survive using it.
