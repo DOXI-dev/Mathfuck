@@ -15,7 +15,7 @@ $$\text{EML}(a, b) = e^a - \ln(b)$$
 - If you mess up your stack, restart the calculator and rethink your life choices.
 
 ## Quick Start
-Just go to: https://doxi-dev.github.io/mathfuck
+Just go to: https://doxi-dev.github.io/Mathfuck
 
 Or download the python script:
 ```bash
